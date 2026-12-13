@@ -3,8 +3,6 @@ class StockSpanner:
     def __init__(self):
         self.l=[]
         self.stk=[]
-        
-
     def next(self, price: int) -> int:
         self.l.append(price)
         while self.stk and self.l[self.stk[-1]]<=price:

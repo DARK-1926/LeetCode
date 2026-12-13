@@ -7,8 +7,8 @@
 | Difficulty | Medium |
 | Topics | Stack, Design, Monotonic Stack, Data Stream |
 | Language | Python3 |
-| Runtime | 171 ms (beats 30.2%) |
-| Memory | 25.3 MB (beats 5.5%) |
+| Runtime | 145 ms (beats 86.3%) |
+| Memory | 25.5 MB (beats 5.5%) |
 | Solved on | 2026-12-13 |
 
 Code: [solution.py](solution.py)
