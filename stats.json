@@ -8,6 +8,15 @@
     ],
     "date": "2026-12-13"
   },
+  "347": {
+    "title": "Top K Frequent Elements",
+    "difficulty": "Medium",
+    "folder": "problems/0347-top-k-frequent-elements",
+    "languages": [
+      "Python3"
+    ],
+    "date": "2026-12-13"
+  },
   "503": {
     "title": "Next Greater Element II",
     "difficulty": "Medium",
