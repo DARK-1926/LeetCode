@@ -1,4 +1,13 @@
 {
+  "698": {
+    "title": "Partition to K Equal Sum Subsets",
+    "difficulty": "Medium",
+    "folder": "problems/0698-partition-to-k-equal-sum-subsets",
+    "languages": [
+      "Python3"
+    ],
+    "date": "2026-12-13"
+  },
   "901": {
     "title": "Online Stock Span",
     "difficulty": "Medium",
