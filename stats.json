@@ -1,4 +1,13 @@
 {
+  "78": {
+    "title": "Subsets",
+    "difficulty": "Medium",
+    "folder": "problems/0078-subsets",
+    "languages": [
+      "Python3"
+    ],
+    "date": "2026-12-13"
+  },
   "698": {
     "title": "Partition to K Equal Sum Subsets",
     "difficulty": "Medium",
