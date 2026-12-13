@@ -1,0 +1,11 @@
+{
+  "901": {
+    "title": "Online Stock Span",
+    "difficulty": "Medium",
+    "folder": "problems/0901-online-stock-span",
+    "languages": [
+      "Python3"
+    ],
+    "date": "2026-12-13"
+  }
+}
