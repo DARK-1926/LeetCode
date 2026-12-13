@@ -43,5 +43,15 @@
       "Python3"
     ],
     "date": "2026-12-13"
+  },
+  "codechef:PLAYFIT": {
+    "platform": "CodeChef",
+    "title": "PLAYFIT",
+    "difficulty": "",
+    "folder": "codechef/PLAYFIT",
+    "languages": [
+      "Python3"
+    ],
+    "date": "2026-12-13"
   }
 }
