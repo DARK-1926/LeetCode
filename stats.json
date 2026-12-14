@@ -53,5 +53,15 @@
       "Python3"
     ],
     "date": "2026-12-13"
+  },
+  "codechef:SUBMIN": {
+    "platform": "CodeChef",
+    "title": "SUBMIN",
+    "difficulty": "",
+    "folder": "codechef/SUBMIN",
+    "languages": [
+      "Python3"
+    ],
+    "date": "2026-12-14"
   }
 }
