@@ -8,6 +8,16 @@
     ],
     "date": "2026-12-13"
   },
+  "217": {
+    "platform": "LeetCode",
+    "title": "Contains Duplicate",
+    "difficulty": "Easy",
+    "folder": "problems/0217-contains-duplicate",
+    "languages": [
+      "Python"
+    ],
+    "date": "2026-12-14"
+  },
   "347": {
     "title": "Top K Frequent Elements",
     "difficulty": "Medium",

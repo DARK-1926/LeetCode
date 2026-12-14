@@ -1,10 +1,11 @@
 # My coding solutions
 
-**7 solved** - Easy 0 · Medium 5 · Hard 0
+**8 solved** - Easy 1 · Medium 5 · Hard 0
 
 | Platform | Problem | Difficulty | Language | Last solved |
 |---|---|---|---|---|
 | LeetCode | [78. Subsets](problems/0078-subsets/) | Medium | Python3 | 2026-12-13 |
+| LeetCode | [217. Contains Duplicate](problems/0217-contains-duplicate/) | Easy | Python | 2026-12-14 |
 | LeetCode | [347. Top K Frequent Elements](problems/0347-top-k-frequent-elements/) | Medium | Python3 | 2026-12-13 |
 | LeetCode | [503. Next Greater Element II](problems/0503-next-greater-element-ii/) | Medium | Python3 | 2026-12-13 |
 | LeetCode | [698. Partition to K Equal Sum Subsets](problems/0698-partition-to-k-equal-sum-subsets/) | Medium | Python3 | 2026-12-13 |
