@@ -73,5 +73,15 @@
       "Python3"
     ],
     "date": "2026-12-14"
+  },
+  "codechef:PLPROCESS": {
+    "platform": "CodeChef",
+    "title": "PLPROCESS",
+    "difficulty": "",
+    "folder": "codechef/PLPROCESS",
+    "languages": [
+      "Python3"
+    ],
+    "date": "2026-12-15"
   }
 }
