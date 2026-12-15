@@ -12,6 +12,6 @@
 | LeetCode | [901. Online Stock Span](problems/0901-online-stock-span/) | Medium | Python3 | 2026-12-13 |
 | CodeChef | [PLAYFIT](codechef/PLAYFIT/) | - | Python3 | 2026-12-13 |
 | CodeChef | [PLPROCESS](codechef/PLPROCESS/) | - | Python3 | 2026-12-15 |
-| CodeChef | [SUBMIN](codechef/SUBMIN/) | - | Python3 | 2026-12-14 |
+| CodeChef | [SUBMIN](codechef/SUBMIN/) | - | Python3 | 2026-12-15 |
 
 _Committed automatically by LeetCode Sync._

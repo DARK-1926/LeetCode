@@ -15,10 +15,11 @@ for i in range(n):
         a=stk.pop()
         nxt[a]=i
     stk.append(i)
-freq={}
+dic={}
 for i in range(n):
-    left=i-prev[i]
-    right=nxt[i]-i
-    freq[arr[i]]=freq.get(arr[i],0)+left*right
+    low=i-prev[i]
+    high=nxt[i]-i
+    dic[arr[i]]=dic.get(arr[i],0)+low*high
 for i in range(int(input())):
-    print(freq.get(int(input()),0))
+    a=int(input())
+    print(dic.get(a,0))
