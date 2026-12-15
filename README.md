@@ -10,7 +10,7 @@
 | LeetCode | [503. Next Greater Element II](problems/0503-next-greater-element-ii/) | Medium | Python3 | 2026-12-13 |
 | LeetCode | [698. Partition to K Equal Sum Subsets](problems/0698-partition-to-k-equal-sum-subsets/) | Medium | Python3 | 2026-12-13 |
 | LeetCode | [901. Online Stock Span](problems/0901-online-stock-span/) | Medium | Python3 | 2026-12-13 |
-| CodeChef | [PLAYFIT](codechef/PLAYFIT/) | - | Python3 | 2026-12-13 |
+| CodeChef | [PLAYFIT](codechef/PLAYFIT/) | - | Python3 | 2026-12-15 |
 | CodeChef | [PLPROCESS](codechef/PLPROCESS/) | - | Python3 | 2026-12-15 |
 | CodeChef | [SUBMIN](codechef/SUBMIN/) | - | Python3 | 2026-12-15 |
 
