@@ -8,6 +8,16 @@
     ],
     "date": "2026-12-13"
   },
+  "146": {
+    "platform": "LeetCode",
+    "title": "LRU Cache",
+    "difficulty": "Medium",
+    "folder": "problems/0146-lru-cache",
+    "languages": [
+      "Python"
+    ],
+    "date": "2026-12-15"
+  },
   "217": {
     "platform": "LeetCode",
     "title": "Contains Duplicate",
