@@ -46,6 +46,16 @@
     ],
     "date": "2026-12-13"
   },
+  "525": {
+    "platform": "LeetCode",
+    "title": "Contiguous Array",
+    "difficulty": "Medium",
+    "folder": "problems/0525-contiguous-array",
+    "languages": [
+      "Python3"
+    ],
+    "date": "2026-12-16"
+  },
   "547": {
     "platform": "LeetCode",
     "title": "Number of Provinces",
