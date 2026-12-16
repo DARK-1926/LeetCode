@@ -1,6 +1,6 @@
 # My coding solutions
 
-**13 solved** - Easy 1 · Medium 7 · Hard 0
+**14 solved** - Easy 1 · Medium 7 · Hard 0
 
 | Platform | Problem | Difficulty | Language | Last solved |
 |---|---|---|---|---|
@@ -14,6 +14,7 @@
 | LeetCode | [901. Online Stock Span](problems/0901-online-stock-span/) | Medium | Python3 | 2026-12-13 |
 | CodeChef | [ARRHALVES](codechef/ARRHALVES/) | - | Python3 | 2026-12-16 |
 | CodeChef | [EQUALITY](codechef/EQUALITY/) | - | Python3 | 2026-12-16 |
+| CodeChef | [FIVESETS](codechef/FIVESETS/) | - | Python3 | 2026-12-16 |
 | CodeChef | [PLAYFIT](codechef/PLAYFIT/) | - | Python3 | 2026-12-15 |
 | CodeChef | [PLPROCESS](codechef/PLPROCESS/) | - | Python3 | 2026-12-15 |
 | CodeChef | [SUBMIN](codechef/SUBMIN/) | - | Python3 | 2026-12-15 |

@@ -123,5 +123,15 @@
       "Python3"
     ],
     "date": "2026-12-16"
+  },
+  "codechef:FIVESETS": {
+    "platform": "CodeChef",
+    "title": "FIVESETS",
+    "difficulty": "",
+    "folder": "codechef/FIVESETS",
+    "languages": [
+      "Python3"
+    ],
+    "date": "2026-12-16"
   }
 }
