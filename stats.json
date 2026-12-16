@@ -143,5 +143,15 @@
       "Python3"
     ],
     "date": "2026-12-16"
+  },
+  "codechef:BADGEMAX": {
+    "platform": "CodeChef",
+    "title": "BADGEMAX",
+    "difficulty": "",
+    "folder": "codechef/BADGEMAX",
+    "languages": [
+      "Python3"
+    ],
+    "date": "2026-12-16"
   }
 }
