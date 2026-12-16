@@ -133,5 +133,15 @@
       "Python3"
     ],
     "date": "2026-12-16"
+  },
+  "codechef:COMEBACKS": {
+    "platform": "CodeChef",
+    "title": "COMEBACKS",
+    "difficulty": "",
+    "folder": "codechef/COMEBACKS",
+    "languages": [
+      "Python3"
+    ],
+    "date": "2026-12-16"
   }
 }

@@ -1,6 +1,6 @@
 # My coding solutions
 
-**14 solved** - Easy 1 · Medium 7 · Hard 0
+**15 solved** - Easy 1 · Medium 7 · Hard 0
 
 | Platform | Problem | Difficulty | Language | Last solved |
 |---|---|---|---|---|
@@ -13,6 +13,7 @@
 | LeetCode | [698. Partition to K Equal Sum Subsets](problems/0698-partition-to-k-equal-sum-subsets/) | Medium | Python3 | 2026-12-13 |
 | LeetCode | [901. Online Stock Span](problems/0901-online-stock-span/) | Medium | Python3 | 2026-12-13 |
 | CodeChef | [ARRHALVES](codechef/ARRHALVES/) | - | Python3 | 2026-12-16 |
+| CodeChef | [COMEBACKS](codechef/COMEBACKS/) | - | Python3 | 2026-12-16 |
 | CodeChef | [EQUALITY](codechef/EQUALITY/) | - | Python3 | 2026-12-16 |
 | CodeChef | [FIVESETS](codechef/FIVESETS/) | - | Python3 | 2026-12-16 |
 | CodeChef | [PLAYFIT](codechef/PLAYFIT/) | - | Python3 | 2026-12-15 |
