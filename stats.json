@@ -74,6 +74,16 @@
     ],
     "date": "2026-12-13"
   },
+  "907": {
+    "platform": "LeetCode",
+    "title": "Sum of Subarray Minimums",
+    "difficulty": "Medium",
+    "folder": "problems/0907-sum-of-subarray-minimums",
+    "languages": [
+      "Python3"
+    ],
+    "date": "2026-12-16"
+  },
   "codechef:PLAYFIT": {
     "platform": "CodeChef",
     "title": "PLAYFIT",
