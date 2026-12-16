@@ -113,5 +113,15 @@
       "Python3"
     ],
     "date": "2026-12-16"
+  },
+  "codechef:EQUALITY": {
+    "platform": "CodeChef",
+    "title": "EQUALITY",
+    "difficulty": "",
+    "folder": "codechef/EQUALITY",
+    "languages": [
+      "Python3"
+    ],
+    "date": "2026-12-16"
   }
 }
