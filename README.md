@@ -1,6 +1,6 @@
 # My coding solutions
 
-**16 solved** - Easy 1 · Medium 7 · Hard 0
+**17 solved** - Easy 1 · Medium 7 · Hard 0
 
 | Platform | Problem | Difficulty | Language | Last solved |
 |---|---|---|---|---|
@@ -20,5 +20,6 @@
 | CodeChef | [PLAYFIT](codechef/PLAYFIT/) | - | Python3 | 2026-12-15 |
 | CodeChef | [PLPROCESS](codechef/PLPROCESS/) | - | Python3 | 2026-12-15 |
 | CodeChef | [SUBMIN](codechef/SUBMIN/) | - | Python3 | 2026-12-15 |
+| CodeChef | [WHIPLASH](codechef/WHIPLASH/) | - | Python3 | 2026-12-16 |
 
 _Committed automatically by LeetCode Sync._

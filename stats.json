@@ -153,5 +153,15 @@
       "Python3"
     ],
     "date": "2026-12-16"
+  },
+  "codechef:WHIPLASH": {
+    "platform": "CodeChef",
+    "title": "WHIPLASH",
+    "difficulty": "",
+    "folder": "codechef/WHIPLASH",
+    "languages": [
+      "Python3"
+    ],
+    "date": "2026-12-16"
   }
 }
