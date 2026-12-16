@@ -46,6 +46,16 @@
     ],
     "date": "2026-12-13"
   },
+  "547": {
+    "platform": "LeetCode",
+    "title": "Number of Provinces",
+    "difficulty": "Medium",
+    "folder": "problems/0547-number-of-provinces",
+    "languages": [
+      "Python3"
+    ],
+    "date": "2026-12-16"
+  },
   "698": {
     "title": "Partition to K Equal Sum Subsets",
     "difficulty": "Medium",
