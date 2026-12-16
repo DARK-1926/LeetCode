@@ -1,6 +1,6 @@
 # My coding solutions
 
-**11 solved** - Easy 1 · Medium 7 · Hard 0
+**12 solved** - Easy 1 · Medium 7 · Hard 0
 
 | Platform | Problem | Difficulty | Language | Last solved |
 |---|---|---|---|---|
@@ -12,6 +12,7 @@
 | LeetCode | [547. Number of Provinces](problems/0547-number-of-provinces/) | Medium | Python3 | 2026-12-16 |
 | LeetCode | [698. Partition to K Equal Sum Subsets](problems/0698-partition-to-k-equal-sum-subsets/) | Medium | Python3 | 2026-12-13 |
 | LeetCode | [901. Online Stock Span](problems/0901-online-stock-span/) | Medium | Python3 | 2026-12-13 |
+| CodeChef | [ARRHALVES](codechef/ARRHALVES/) | - | Python3 | 2026-12-16 |
 | CodeChef | [PLAYFIT](codechef/PLAYFIT/) | - | Python3 | 2026-12-15 |
 | CodeChef | [PLPROCESS](codechef/PLPROCESS/) | - | Python3 | 2026-12-15 |
 | CodeChef | [SUBMIN](codechef/SUBMIN/) | - | Python3 | 2026-12-15 |

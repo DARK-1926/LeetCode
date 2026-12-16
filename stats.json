@@ -103,5 +103,15 @@
       "Python3"
     ],
     "date": "2026-12-15"
+  },
+  "codechef:ARRHALVES": {
+    "platform": "CodeChef",
+    "title": "ARRHALVES",
+    "difficulty": "",
+    "folder": "codechef/ARRHALVES",
+    "languages": [
+      "Python3"
+    ],
+    "date": "2026-12-16"
   }
 }
