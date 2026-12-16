@@ -84,6 +84,16 @@
     ],
     "date": "2026-12-16"
   },
+  "973": {
+    "platform": "LeetCode",
+    "title": "K Closest Points to Origin",
+    "difficulty": "Medium",
+    "folder": "problems/0973-k-closest-points-to-origin",
+    "languages": [
+      "Python3"
+    ],
+    "date": "2026-12-16"
+  },
   "codechef:PLAYFIT": {
     "platform": "CodeChef",
     "title": "PLAYFIT",

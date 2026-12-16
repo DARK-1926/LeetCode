@@ -1,6 +1,6 @@
 # My coding solutions
 
-**18 solved** - Easy 1 · Medium 8 · Hard 0
+**19 solved** - Easy 1 · Medium 9 · Hard 0
 
 | Platform | Problem | Difficulty | Language | Last solved |
 |---|---|---|---|---|
@@ -13,6 +13,7 @@
 | LeetCode | [698. Partition to K Equal Sum Subsets](problems/0698-partition-to-k-equal-sum-subsets/) | Medium | Python3 | 2026-12-13 |
 | LeetCode | [901. Online Stock Span](problems/0901-online-stock-span/) | Medium | Python3 | 2026-12-13 |
 | LeetCode | [907. Sum of Subarray Minimums](problems/0907-sum-of-subarray-minimums/) | Medium | Python3 | 2026-12-16 |
+| LeetCode | [973. K Closest Points to Origin](problems/0973-k-closest-points-to-origin/) | Medium | Python3 | 2026-12-16 |
 | CodeChef | [ARRHALVES](codechef/ARRHALVES/) | - | Python3 | 2026-12-16 |
 | CodeChef | [BADGEMAX](codechef/BADGEMAX/) | - | Python3 | 2026-12-16 |
 | CodeChef | [COMEBACKS](codechef/COMEBACKS/) | - | Python3 | 2026-12-16 |
