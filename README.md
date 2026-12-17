@@ -1,6 +1,6 @@
 # My coding solutions
 
-**21 solved** - Easy 1 · Medium 11 · Hard 0
+**22 solved** - Easy 1 · Medium 12 · Hard 0
 
 | Platform | Problem | Difficulty | Language | Last solved |
 |---|---|---|---|---|
@@ -13,6 +13,7 @@
 | LeetCode | [525. Contiguous Array](problems/0525-contiguous-array/) | Medium | Python3 | 2026-12-16 |
 | LeetCode | [547. Number of Provinces](problems/0547-number-of-provinces/) | Medium | Python3 | 2026-12-16 |
 | LeetCode | [698. Partition to K Equal Sum Subsets](problems/0698-partition-to-k-equal-sum-subsets/) | Medium | Python3 | 2026-12-13 |
+| LeetCode | [721. Accounts Merge](problems/0721-accounts-merge/) | Medium | Python3 | 2026-12-17 |
 | LeetCode | [901. Online Stock Span](problems/0901-online-stock-span/) | Medium | Python3 | 2026-12-13 |
 | LeetCode | [907. Sum of Subarray Minimums](problems/0907-sum-of-subarray-minimums/) | Medium | Python3 | 2026-12-16 |
 | LeetCode | [973. K Closest Points to Origin](problems/0973-k-closest-points-to-origin/) | Medium | Python3 | 2026-12-16 |

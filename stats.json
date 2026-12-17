@@ -85,6 +85,16 @@
     ],
     "date": "2026-12-13"
   },
+  "721": {
+    "platform": "LeetCode",
+    "title": "Accounts Merge",
+    "difficulty": "Medium",
+    "folder": "problems/0721-accounts-merge",
+    "languages": [
+      "Python3"
+    ],
+    "date": "2026-12-17"
+  },
   "901": {
     "title": "Online Stock Span",
     "difficulty": "Medium",
