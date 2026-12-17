@@ -1,6 +1,6 @@
 # My coding solutions
 
-**25 solved** - Easy 1 · Medium 13 · Hard 0
+**26 solved** - Easy 1 · Medium 14 · Hard 0
 
 | Platform | Problem | Difficulty | Language | Last solved |
 |---|---|---|---|---|
@@ -12,6 +12,7 @@
 | LeetCode | [503. Next Greater Element II](problems/0503-next-greater-element-ii/) | Medium | Python3 | 2026-12-13 |
 | LeetCode | [525. Contiguous Array](problems/0525-contiguous-array/) | Medium | Python3 | 2026-12-16 |
 | LeetCode | [547. Number of Provinces](problems/0547-number-of-provinces/) | Medium | Python3 | 2026-12-16 |
+| LeetCode | [695. Max Area of Island](problems/0695-max-area-of-island/) | Medium | Python3 | 2026-12-17 |
 | LeetCode | [698. Partition to K Equal Sum Subsets](problems/0698-partition-to-k-equal-sum-subsets/) | Medium | Python3 | 2026-12-13 |
 | LeetCode | [721. Accounts Merge](problems/0721-accounts-merge/) | Medium | Python3 | 2026-12-17 |
 | LeetCode | [901. Online Stock Span](problems/0901-online-stock-span/) | Medium | Python3 | 2026-12-13 |

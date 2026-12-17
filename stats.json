@@ -76,6 +76,16 @@
     ],
     "date": "2026-12-16"
   },
+  "695": {
+    "platform": "LeetCode",
+    "title": "Max Area of Island",
+    "difficulty": "Medium",
+    "folder": "problems/0695-max-area-of-island",
+    "languages": [
+      "Python3"
+    ],
+    "date": "2026-12-17"
+  },
   "698": {
     "title": "Partition to K Equal Sum Subsets",
     "difficulty": "Medium",
