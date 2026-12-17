@@ -25,6 +25,6 @@
 | CodeChef | [PLAYFIT](codechef/PLAYFIT/) | - | Python3 | 2026-12-15 |
 | CodeChef | [PLPROCESS](codechef/PLPROCESS/) | - | Python3 | 2026-12-15 |
 | CodeChef | [SUBMIN](codechef/SUBMIN/) | - | Python3 | 2026-12-15 |
-| CodeChef | [WHIPLASH](codechef/WHIPLASH/) | - | Python3 | 2026-12-16 |
+| CodeChef | [WHIPLASH](codechef/WHIPLASH/) | - | Python3 | 2026-12-17 |
 
 _Committed automatically by LeetCode Sync._
