@@ -124,6 +124,16 @@
     ],
     "date": "2026-12-16"
   },
+  "1372": {
+    "platform": "LeetCode",
+    "title": "Longest ZigZag Path in a Binary Tree",
+    "difficulty": "Medium",
+    "folder": "problems/1372-longest-zigzag-path-in-a-binary-tree",
+    "languages": [
+      "Python3"
+    ],
+    "date": "2026-12-17"
+  },
   "codechef:PLAYFIT": {
     "platform": "CodeChef",
     "title": "PLAYFIT",

@@ -1,6 +1,6 @@
 # My coding solutions
 
-**24 solved** - Easy 1 · Medium 12 · Hard 0
+**25 solved** - Easy 1 · Medium 13 · Hard 0
 
 | Platform | Problem | Difficulty | Language | Last solved |
 |---|---|---|---|---|
@@ -17,6 +17,7 @@
 | LeetCode | [901. Online Stock Span](problems/0901-online-stock-span/) | Medium | Python3 | 2026-12-13 |
 | LeetCode | [907. Sum of Subarray Minimums](problems/0907-sum-of-subarray-minimums/) | Medium | Python3 | 2026-12-16 |
 | LeetCode | [973. K Closest Points to Origin](problems/0973-k-closest-points-to-origin/) | Medium | Python3 | 2026-12-16 |
+| LeetCode | [1372. Longest ZigZag Path in a Binary Tree](problems/1372-longest-zigzag-path-in-a-binary-tree/) | Medium | Python3 | 2026-12-17 |
 | CodeChef | [ARRHALVES](codechef/ARRHALVES/) | - | Python3 | 2026-12-16 |
 | CodeChef | [BADGEMAX](codechef/BADGEMAX/) | - | Python3 | 2026-12-16 |
 | CodeChef | [CHFHEIST](codechef/CHFHEIST/) | - | Python3 | 2026-12-17 |
