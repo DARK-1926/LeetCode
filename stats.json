@@ -223,5 +223,15 @@
       "Python3"
     ],
     "date": "2026-12-17"
+  },
+  "codechef:COLOUR": {
+    "platform": "CodeChef",
+    "title": "COLOUR",
+    "difficulty": "",
+    "folder": "codechef/COLOUR",
+    "languages": [
+      "Python3"
+    ],
+    "date": "2026-12-17"
   }
 }

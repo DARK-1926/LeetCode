@@ -1,6 +1,6 @@
 # My coding solutions
 
-**23 solved** - Easy 1 · Medium 12 · Hard 0
+**24 solved** - Easy 1 · Medium 12 · Hard 0
 
 | Platform | Problem | Difficulty | Language | Last solved |
 |---|---|---|---|---|
@@ -20,6 +20,7 @@
 | CodeChef | [ARRHALVES](codechef/ARRHALVES/) | - | Python3 | 2026-12-16 |
 | CodeChef | [BADGEMAX](codechef/BADGEMAX/) | - | Python3 | 2026-12-16 |
 | CodeChef | [CHFHEIST](codechef/CHFHEIST/) | - | Python3 | 2026-12-17 |
+| CodeChef | [COLOUR](codechef/COLOUR/) | - | Python3 | 2026-12-17 |
 | CodeChef | [COMEBACKS](codechef/COMEBACKS/) | - | Python3 | 2026-12-16 |
 | CodeChef | [EQUALITY](codechef/EQUALITY/) | - | Python3 | 2026-12-16 |
 | CodeChef | [FIVESETS](codechef/FIVESETS/) | - | Python3 | 2026-12-16 |
