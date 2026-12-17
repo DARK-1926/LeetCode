@@ -213,5 +213,15 @@
       "Python3"
     ],
     "date": "2026-12-17"
+  },
+  "codechef:CHFHEIST": {
+    "platform": "CodeChef",
+    "title": "CHFHEIST",
+    "difficulty": "",
+    "folder": "codechef/CHFHEIST",
+    "languages": [
+      "Python3"
+    ],
+    "date": "2026-12-17"
   }
 }

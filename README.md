@@ -1,6 +1,6 @@
 # My coding solutions
 
-**22 solved** - Easy 1 · Medium 12 · Hard 0
+**23 solved** - Easy 1 · Medium 12 · Hard 0
 
 | Platform | Problem | Difficulty | Language | Last solved |
 |---|---|---|---|---|
@@ -19,6 +19,7 @@
 | LeetCode | [973. K Closest Points to Origin](problems/0973-k-closest-points-to-origin/) | Medium | Python3 | 2026-12-16 |
 | CodeChef | [ARRHALVES](codechef/ARRHALVES/) | - | Python3 | 2026-12-16 |
 | CodeChef | [BADGEMAX](codechef/BADGEMAX/) | - | Python3 | 2026-12-16 |
+| CodeChef | [CHFHEIST](codechef/CHFHEIST/) | - | Python3 | 2026-12-17 |
 | CodeChef | [COMEBACKS](codechef/COMEBACKS/) | - | Python3 | 2026-12-16 |
 | CodeChef | [EQUALITY](codechef/EQUALITY/) | - | Python3 | 2026-12-16 |
 | CodeChef | [FIVESETS](codechef/FIVESETS/) | - | Python3 | 2026-12-16 |
