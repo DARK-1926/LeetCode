@@ -28,6 +28,16 @@
     ],
     "date": "2026-12-14"
   },
+  "329": {
+    "platform": "LeetCode",
+    "title": "Longest Increasing Path in a Matrix",
+    "difficulty": "Hard",
+    "folder": "problems/0329-longest-increasing-path-in-a-matrix",
+    "languages": [
+      "Python3"
+    ],
+    "date": "2026-12-18"
+  },
   "347": {
     "title": "Top K Frequent Elements",
     "difficulty": "Medium",
