@@ -6,7 +6,7 @@ for i in range(int(input())):
     cnt=0
     gr=0
     for i in arr:
-        if i>n:
+        if i >n:
             gr+=1
         else:
             cnt+=gr

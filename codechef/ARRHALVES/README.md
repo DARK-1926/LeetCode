@@ -8,11 +8,9 @@
 | Difficulty | - |
 | Topics | - |
 | Language | Python3 |
-| Solved on | 2026-12-16 |
+| Solved on | 2026-12-18 |
 
 Code: [solution.py](solution.py)
-
-![Accepted submission](screenshot.png)
 
 ## My approach
 
