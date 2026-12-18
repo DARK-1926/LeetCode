@@ -8,6 +8,16 @@
     ],
     "date": "2026-12-13"
   },
+  "91": {
+    "platform": "LeetCode",
+    "title": "Decode Ways",
+    "difficulty": "Medium",
+    "folder": "problems/0091-decode-ways",
+    "languages": [
+      "Python3"
+    ],
+    "date": "2026-12-18"
+  },
   "146": {
     "platform": "LeetCode",
     "title": "LRU Cache",

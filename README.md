@@ -1,10 +1,11 @@
 # My coding solutions
 
-**29 solved** - Easy 1 · Medium 14 · Hard 1
+**30 solved** - Easy 1 · Medium 15 · Hard 1
 
 | Platform | Problem | Difficulty | Language | Last solved |
 |---|---|---|---|---|
 | LeetCode | [78. Subsets](problems/0078-subsets/) | Medium | Python3 | 2026-12-13 |
+| LeetCode | [91. Decode Ways](problems/0091-decode-ways/) | Medium | Python3 | 2026-12-18 |
 | LeetCode | [146. LRU Cache](problems/0146-lru-cache/) | Medium | Python | 2026-12-15 |
 | LeetCode | [217. Contains Duplicate](problems/0217-contains-duplicate/) | Easy | Python | 2026-12-14 |
 | LeetCode | [329. Longest Increasing Path in a Matrix](problems/0329-longest-increasing-path-in-a-matrix/) | Hard | Python3 | 2026-12-18 |
