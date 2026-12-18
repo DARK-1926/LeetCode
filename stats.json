@@ -263,5 +263,15 @@
       "Python3"
     ],
     "date": "2026-12-18"
+  },
+  "codechef:STRAME": {
+    "platform": "CodeChef",
+    "title": "STRAME",
+    "difficulty": "",
+    "folder": "codechef/STRAME",
+    "languages": [
+      "Python3"
+    ],
+    "date": "2026-12-18"
   }
 }
