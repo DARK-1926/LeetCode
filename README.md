@@ -10,7 +10,7 @@
 | LeetCode | [217. Contains Duplicate](problems/0217-contains-duplicate/) | Easy | Python | 2026-12-14 |
 | LeetCode | [329. Longest Increasing Path in a Matrix](problems/0329-longest-increasing-path-in-a-matrix/) | Hard | Python3 | 2026-12-18 |
 | LeetCode | [347. Top K Frequent Elements](problems/0347-top-k-frequent-elements/) | Medium | Python3 | 2026-12-13 |
-| LeetCode | [464. Can I Win](problems/0464-can-i-win/) | Medium | Python3 | 2026-12-17 |
+| LeetCode | [464. Can I Win](problems/0464-can-i-win/) | Medium | Python3 | 2026-12-18 |
 | LeetCode | [503. Next Greater Element II](problems/0503-next-greater-element-ii/) | Medium | Python3 | 2026-12-13 |
 | LeetCode | [525. Contiguous Array](problems/0525-contiguous-array/) | Medium | Python3 | 2026-12-16 |
 | LeetCode | [547. Number of Provinces](problems/0547-number-of-provinces/) | Medium | Python3 | 2026-12-16 |
