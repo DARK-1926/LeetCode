@@ -1,6 +1,6 @@
 # My coding solutions
 
-**26 solved** - Easy 1 · Medium 14 · Hard 0
+**27 solved** - Easy 1 · Medium 14 · Hard 0
 
 | Platform | Problem | Difficulty | Language | Last solved |
 |---|---|---|---|---|
@@ -28,6 +28,7 @@
 | CodeChef | [FIVESETS](codechef/FIVESETS/) | - | Python3 | 2026-12-16 |
 | CodeChef | [PLAYFIT](codechef/PLAYFIT/) | - | Python3 | 2026-12-15 |
 | CodeChef | [PLPROCESS](codechef/PLPROCESS/) | - | Python3 | 2026-12-15 |
+| CodeChef | [PMA](codechef/PMA/) | - | Python3 | 2026-12-18 |
 | CodeChef | [SUBMIN](codechef/SUBMIN/) | - | Python3 | 2026-12-15 |
 | CodeChef | [WHIPLASH](codechef/WHIPLASH/) | - | Python3 | 2026-12-17 |
 

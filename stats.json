@@ -253,5 +253,15 @@
       "Python3"
     ],
     "date": "2026-12-17"
+  },
+  "codechef:PMA": {
+    "platform": "CodeChef",
+    "title": "PMA",
+    "difficulty": "",
+    "folder": "codechef/PMA",
+    "languages": [
+      "Python3"
+    ],
+    "date": "2026-12-18"
   }
 }
