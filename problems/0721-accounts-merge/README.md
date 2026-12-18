@@ -8,9 +8,9 @@
 | Difficulty | Medium |
 | Topics | Array, Hash Table, String, Depth-First Search, Breadth-First Search, Union-Find, Sorting |
 | Language | Python3 |
-| Runtime | 27 ms (beats 67.6%) |
-| Memory | 22.4 MB (beats 63.1%) |
-| Solved on | 2026-12-17 |
+| Runtime | 30 ms (beats 60.6%) |
+| Memory | 22.3 MB (beats 70.2%) |
+| Solved on | 2026-12-18 |
 
 Code: [solution.py](solution.py)
 

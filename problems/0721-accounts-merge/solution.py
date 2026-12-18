@@ -17,15 +17,13 @@ class Solution:
             parent[rb]=ra
             if rank[ra]==rank[rb]:
                 rank[ra]+=1
-        email={}
+        ee={}
         for i,j in enumerate(accounts):
-            for ema in j[1:]:
-                if ema in email:
-                    union(email[ema],i)
-                else:
-                    email[ema]=i
-        group={}
-        for i in email:
-            root=find(email[i])
-            group.setdefault(root,set()).add(i)
-        return [[accounts[i][0]]+sorted(list(group[i])) for i in group]
+            for email in j[1:]:
+                if email in ee:
+                    union(i,ee[email])
+                ee[email]=i
+        order={}
+        for k in ee:
+            order.setdefault(find(ee[k]),set()).add(k)
+        return [[accounts[i][0]]+sorted(list(order[i])) for i in order]
