@@ -38,6 +38,16 @@
     ],
     "date": "2026-12-14"
   },
+  "295": {
+    "platform": "LeetCode",
+    "title": "Find Median from Data Stream",
+    "difficulty": "Hard",
+    "folder": "problems/0295-find-median-from-data-stream",
+    "languages": [
+      "Python3"
+    ],
+    "date": "2026-12-19"
+  },
   "329": {
     "platform": "LeetCode",
     "title": "Longest Increasing Path in a Matrix",

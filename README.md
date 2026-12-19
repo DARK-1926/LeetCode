@@ -1,6 +1,6 @@
 # My coding solutions
 
-**32 solved** - Easy 1 · Medium 17 · Hard 1
+**33 solved** - Easy 1 · Medium 17 · Hard 2
 
 | Platform | Problem | Difficulty | Language | Last solved |
 |---|---|---|---|---|
@@ -8,6 +8,7 @@
 | LeetCode | [91. Decode Ways](problems/0091-decode-ways/) | Medium | Python3 | 2026-12-18 |
 | LeetCode | [146. LRU Cache](problems/0146-lru-cache/) | Medium | Python | 2026-12-15 |
 | LeetCode | [217. Contains Duplicate](problems/0217-contains-duplicate/) | Easy | Python | 2026-12-14 |
+| LeetCode | [295. Find Median from Data Stream](problems/0295-find-median-from-data-stream/) | Hard | Python3 | 2026-12-19 |
 | LeetCode | [329. Longest Increasing Path in a Matrix](problems/0329-longest-increasing-path-in-a-matrix/) | Hard | Python3 | 2026-12-18 |
 | LeetCode | [347. Top K Frequent Elements](problems/0347-top-k-frequent-elements/) | Medium | Python3 | 2026-12-13 |
 | LeetCode | [378. Kth Smallest Element in a Sorted Matrix](problems/0378-kth-smallest-element-in-a-sorted-matrix/) | Medium | Python3 | 2026-12-19 |
