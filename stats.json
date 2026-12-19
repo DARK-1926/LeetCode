@@ -125,6 +125,16 @@
     ],
     "date": "2026-12-18"
   },
+  "802": {
+    "platform": "LeetCode",
+    "title": "Find Eventual Safe States",
+    "difficulty": "Medium",
+    "folder": "problems/0802-find-eventual-safe-states",
+    "languages": [
+      "Python3"
+    ],
+    "date": "2026-12-19"
+  },
   "901": {
     "title": "Online Stock Span",
     "difficulty": "Medium",
