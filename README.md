@@ -31,7 +31,7 @@
 | CodeChef | [COMEBACKS](codechef/COMEBACKS/) | - | Python3 | 2026-12-16 |
 | CodeChef | [EQUALITY](codechef/EQUALITY/) | - | Python3 | 2026-12-16 |
 | CodeChef | [FIVESETS](codechef/FIVESETS/) | - | Python3 | 2026-12-16 |
-| CodeChef | [PLAYFIT](codechef/PLAYFIT/) | - | Python3 | 2026-12-15 |
+| CodeChef | [PLAYFIT](codechef/PLAYFIT/) | - | Python3 | 2026-12-21 |
 | CodeChef | [PLPROCESS](codechef/PLPROCESS/) | - | Python3 | 2026-12-15 |
 | CodeChef | [PMA](codechef/PMA/) | - | Python3 | 2026-12-18 |
 | CodeChef | [REMELEM](codechef/REMELEM/) | - | Python3 | 2026-12-21 |
