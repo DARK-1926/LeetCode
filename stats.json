@@ -48,6 +48,16 @@
     ],
     "date": "2026-12-14"
   },
+  "230": {
+    "platform": "LeetCode",
+    "title": "Kth Smallest Element in a BST",
+    "difficulty": "Medium",
+    "folder": "problems/0230-kth-smallest-element-in-a-bst",
+    "languages": [
+      "Python3"
+    ],
+    "date": "2026-12-21"
+  },
   "295": {
     "platform": "LeetCode",
     "title": "Find Median from Data Stream",
