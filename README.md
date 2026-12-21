@@ -1,9 +1,10 @@
 # My coding solutions
 
-**40 solved** - Easy 1 · Medium 21 · Hard 2
+**41 solved** - Easy 1 · Medium 22 · Hard 2
 
 | Platform | Problem | Difficulty | Language | Last solved |
 |---|---|---|---|---|
+| LeetCode | [46. Permutations](problems/0046-permutations/) | Medium | Python3 | 2026-12-21 |
 | LeetCode | [78. Subsets](problems/0078-subsets/) | Medium | Python3 | 2026-12-13 |
 | LeetCode | [91. Decode Ways](problems/0091-decode-ways/) | Medium | Python3 | 2026-12-18 |
 | LeetCode | [98. Validate Binary Search Tree](problems/0098-validate-binary-search-tree/) | Medium | Python3 | 2026-12-21 |

@@ -1,4 +1,14 @@
 {
+  "46": {
+    "platform": "LeetCode",
+    "title": "Permutations",
+    "difficulty": "Medium",
+    "folder": "problems/0046-permutations",
+    "languages": [
+      "Python3"
+    ],
+    "date": "2026-12-21"
+  },
   "78": {
     "title": "Subsets",
     "difficulty": "Medium",
