@@ -18,6 +18,16 @@
     ],
     "date": "2026-12-18"
   },
+  "98": {
+    "platform": "LeetCode",
+    "title": "Validate Binary Search Tree",
+    "difficulty": "Medium",
+    "folder": "problems/0098-validate-binary-search-tree",
+    "languages": [
+      "Python3"
+    ],
+    "date": "2026-12-21"
+  },
   "146": {
     "platform": "LeetCode",
     "title": "LRU Cache",
