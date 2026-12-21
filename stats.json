@@ -107,6 +107,16 @@
     ],
     "date": "2026-12-19"
   },
+  "450": {
+    "platform": "LeetCode",
+    "title": "Delete Node in a BST",
+    "difficulty": "Medium",
+    "folder": "problems/0450-delete-node-in-a-bst",
+    "languages": [
+      "Python3"
+    ],
+    "date": "2026-12-21"
+  },
   "464": {
     "platform": "LeetCode",
     "title": "Can I Win",
