@@ -1,12 +1,13 @@
 # My coding solutions
 
-**42 solved** - Easy 1 · Medium 23 · Hard 2
+**43 solved** - Easy 1 · Medium 24 · Hard 2
 
 | Platform | Problem | Difficulty | Language | Last solved |
 |---|---|---|---|---|
 | LeetCode | [39. Combination Sum](problems/0039-combination-sum/) | Medium | Python3 | 2026-12-22 |
 | LeetCode | [46. Permutations](problems/0046-permutations/) | Medium | Python3 | 2026-12-21 |
 | LeetCode | [78. Subsets](problems/0078-subsets/) | Medium | Python3 | 2026-12-13 |
+| LeetCode | [79. Word Search](problems/0079-word-search/) | Medium | Python3 | 2026-12-22 |
 | LeetCode | [91. Decode Ways](problems/0091-decode-ways/) | Medium | Python3 | 2026-12-18 |
 | LeetCode | [98. Validate Binary Search Tree](problems/0098-validate-binary-search-tree/) | Medium | Python3 | 2026-12-21 |
 | LeetCode | [146. LRU Cache](problems/0146-lru-cache/) | Medium | Python | 2026-12-15 |

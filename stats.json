@@ -28,6 +28,16 @@
     ],
     "date": "2026-12-13"
   },
+  "79": {
+    "platform": "LeetCode",
+    "title": "Word Search",
+    "difficulty": "Medium",
+    "folder": "problems/0079-word-search",
+    "languages": [
+      "Python3"
+    ],
+    "date": "2026-12-22"
+  },
   "91": {
     "platform": "LeetCode",
     "title": "Decode Ways",
