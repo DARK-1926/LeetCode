@@ -8,8 +8,8 @@
 | Difficulty | Medium |
 | Topics | Array, String, Backtracking, Depth-First Search, Matrix |
 | Language | Python3 |
-| Runtime | 6487 ms (beats 15.9%) |
-| Memory | 19.2 MB (beats 82.6%) |
+| Runtime | 4235 ms (beats 73.9%) |
+| Memory | 19.4 MB (beats 35.2%) |
 | Solved on | 2026-12-22 |
 
 Code: [solution.py](solution.py)

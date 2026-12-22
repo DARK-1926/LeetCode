@@ -1,32 +1,24 @@
 class Solution:
     def exist(self, board: list[list[str]], word: str) -> bool:
-        n=len(board)
-        m=len(board[0])
-        def solve(ss,r,c,i,vis):
-            if (r,c) in vis:
-                return
-            nonlocal flag
-            if ss!=word[:i]:
-                return
-            elif ss==word:
-                flag=True
-                return
-            else:
-                vis.add((r,c))
-                if r+1<n:
-                    solve(ss+board[r+1][c],r+1,c,i+1,vis)
-                if r-1>=0:
-                    solve(ss+board[r-1][c],r-1,c,i+1,vis)
-                if c+1<m:
-                    solve(ss+board[r][c+1],r,c+1,i+1,vis)
-                if c-1>=0:
-                    solve(ss+board[r][c-1],r,c-1,i+1,vis)
-                vis.remove((r,c))
-                return
-        for i in range(n):
-            for j in range(m):
-                flag=False
-                solve(board[i][j],i,j,1,set())
-                if flag:
+        n, m = len(board), len(board[0])
+        def solve(r, c, i):
+            if i == len(word):
+                return True
+            if (r < 0 or r >= n or c < 0 or c >= m
+                or board[r][c] != word[i]):
+                return False
+            temp = board[r][c]
+            board[r][c] = "#"
+            found = (
+                solve(r+1, c, i+1) or
+                solve(r-1, c, i+1) or
+                solve(r, c+1, i+1) or
+                solve(r, c-1, i+1)
+            )
+            board[r][c] = temp
+            return found
+        for r in range(n):
+            for c in range(m):
+                if solve(r, c, 0):
                     return True
         return False
