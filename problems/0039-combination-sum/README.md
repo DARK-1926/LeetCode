@@ -8,8 +8,8 @@
 | Difficulty | Medium |
 | Topics | Array, Backtracking |
 | Language | Python3 |
-| Runtime | 157 ms (beats 5.0%) |
-| Memory | 19.5 MB (beats 57.1%) |
+| Runtime | 14 ms (beats 19.9%) |
+| Memory | 19.4 MB (beats 57.1%) |
 | Solved on | 2026-12-22 |
 
 Code: [solution.py](solution.py)
