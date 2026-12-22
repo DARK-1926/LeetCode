@@ -10,7 +10,7 @@
 | LeetCode | [79. Word Search](problems/0079-word-search/) | Medium | Python3 | 2026-12-22 |
 | LeetCode | [91. Decode Ways](problems/0091-decode-ways/) | Medium | Python3 | 2026-12-18 |
 | LeetCode | [98. Validate Binary Search Tree](problems/0098-validate-binary-search-tree/) | Medium | Python3 | 2026-12-21 |
-| LeetCode | [146. LRU Cache](problems/0146-lru-cache/) | Medium | Python | 2026-12-15 |
+| LeetCode | [146. LRU Cache](problems/0146-lru-cache/) | Medium | Python | 2026-12-22 |
 | LeetCode | [217. Contains Duplicate](problems/0217-contains-duplicate/) | Easy | Python | 2026-12-14 |
 | LeetCode | [230. Kth Smallest Element in a BST](problems/0230-kth-smallest-element-in-a-bst/) | Medium | Python3 | 2026-12-21 |
 | LeetCode | [235. Lowest Common Ancestor of a Binary Search Tree](problems/0235-lowest-common-ancestor-of-a-binary-search-tree/) | Medium | Python3 | 2026-12-21 |

@@ -49,13 +49,13 @@ class LRUCache(object):
             self._rem(node)
             self._firs(node)
             return
-        nnode=Node(key,value)
-        self.dic[key]=nnode
-        self._firs(nnode)
+        new=Node(key,value)
+        self.dic[key]=new
+        self._firs(new)
         if len(self.dic)>self.capacity:
-            ll=self.tail.prev
-            self._rem(ll)
-            del self.dic[ll.key]
+            last=self.tail.prev
+            self._rem(last)
+            del self.dic[last.key]
         
 
 
