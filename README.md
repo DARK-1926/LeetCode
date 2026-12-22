@@ -1,9 +1,10 @@
 # My coding solutions
 
-**41 solved** - Easy 1 · Medium 22 · Hard 2
+**42 solved** - Easy 1 · Medium 23 · Hard 2
 
 | Platform | Problem | Difficulty | Language | Last solved |
 |---|---|---|---|---|
+| LeetCode | [39. Combination Sum](problems/0039-combination-sum/) | Medium | Python3 | 2026-12-22 |
 | LeetCode | [46. Permutations](problems/0046-permutations/) | Medium | Python3 | 2026-12-21 |
 | LeetCode | [78. Subsets](problems/0078-subsets/) | Medium | Python3 | 2026-12-13 |
 | LeetCode | [91. Decode Ways](problems/0091-decode-ways/) | Medium | Python3 | 2026-12-18 |

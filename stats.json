@@ -1,4 +1,14 @@
 {
+  "39": {
+    "platform": "LeetCode",
+    "title": "Combination Sum",
+    "difficulty": "Medium",
+    "folder": "problems/0039-combination-sum",
+    "languages": [
+      "Python3"
+    ],
+    "date": "2026-12-22"
+  },
   "46": {
     "platform": "LeetCode",
     "title": "Permutations",
