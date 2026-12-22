@@ -15,7 +15,7 @@
 | LeetCode | [230. Kth Smallest Element in a BST](problems/0230-kth-smallest-element-in-a-bst/) | Medium | Python3 | 2026-12-21 |
 | LeetCode | [235. Lowest Common Ancestor of a Binary Search Tree](problems/0235-lowest-common-ancestor-of-a-binary-search-tree/) | Medium | Python3 | 2026-12-21 |
 | LeetCode | [295. Find Median from Data Stream](problems/0295-find-median-from-data-stream/) | Hard | Python3 | 2026-12-19 |
-| LeetCode | [329. Longest Increasing Path in a Matrix](problems/0329-longest-increasing-path-in-a-matrix/) | Hard | Python3 | 2026-12-18 |
+| LeetCode | [329. Longest Increasing Path in a Matrix](problems/0329-longest-increasing-path-in-a-matrix/) | Hard | Python3 | 2026-12-22 |
 | LeetCode | [347. Top K Frequent Elements](problems/0347-top-k-frequent-elements/) | Medium | Python3 | 2026-12-13 |
 | LeetCode | [378. Kth Smallest Element in a Sorted Matrix](problems/0378-kth-smallest-element-in-a-sorted-matrix/) | Medium | Python3 | 2026-12-19 |
 | LeetCode | [450. Delete Node in a BST](problems/0450-delete-node-in-a-bst/) | Medium | Python3 | 2026-12-21 |

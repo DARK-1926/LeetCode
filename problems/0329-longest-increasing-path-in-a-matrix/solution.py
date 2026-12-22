@@ -8,14 +8,14 @@ class Solution:
                 return memo[(r,c)]
             ans=1
             for dr,dc in di:
-                nr,nc=r+dr,c+dc
+                nr=r+dr
+                nc=c+dc
                 if 0<=nr<n and 0<=nc<m and matrix[r][c]<matrix[nr][nc]:
                     ans=max(ans,1+solve(nr,nc))
             memo[(r,c)]=ans
             return ans
-        maxx=-10
+        final=-1
         for i in range(n):
             for j in range(m):
-                maxx=max(maxx,solve(i,j))
-        print(memo)
-        return maxx
+                final=max(final,solve(i,j))
+        return final
