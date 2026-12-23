@@ -197,13 +197,14 @@
     "date": "2026-12-17"
   },
   "698": {
+    "platform": "LeetCode",
     "title": "Partition to K Equal Sum Subsets",
     "difficulty": "Medium",
     "folder": "problems/0698-partition-to-k-equal-sum-subsets",
     "languages": [
       "Python3"
     ],
-    "date": "2026-12-13"
+    "date": "2026-12-23"
   },
   "721": {
     "platform": "LeetCode",

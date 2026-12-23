@@ -10,8 +10,8 @@ class Solution:
         for mask in range(1<<n):
             if not(dp[mask]):
                 continue
-            s=sum([nums[i] for i in range(n) if (mask>>i)&1])
+            summ=sum([nums[i] for i in range(n) if (1<<i)&mask])
             for i in range(n):
-                if not((mask>>i)&1) and (s%target)+nums[i]<=target:
+                if not((1<<i)&mask) and (summ%target)+nums[i]<=target:
                     dp[mask|1<<i]=True
         return dp[(1<<n)-1]
