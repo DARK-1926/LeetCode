@@ -4,12 +4,13 @@
 
 | | |
 |---|---|
+| Platform | LeetCode |
 | Difficulty | Medium |
 | Topics | Array, Stack, Monotonic Stack |
 | Language | Python3 |
-| Runtime | 16 ms (beats 94.9%) |
-| Memory | 20.7 MB (beats 85.9%) |
-| Solved on | 2026-12-13 |
+| Runtime | 18 ms (beats 85.9%) |
+| Memory | 21 MB (beats 41.5%) |
+| Solved on | 2026-12-23 |
 
 Code: [solution.py](solution.py)
 

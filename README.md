@@ -20,7 +20,7 @@
 | LeetCode | [378. Kth Smallest Element in a Sorted Matrix](problems/0378-kth-smallest-element-in-a-sorted-matrix/) | Medium | Python3 | 2026-12-19 |
 | LeetCode | [450. Delete Node in a BST](problems/0450-delete-node-in-a-bst/) | Medium | Python3 | 2026-12-21 |
 | LeetCode | [464. Can I Win](problems/0464-can-i-win/) | Medium | Python3 | 2026-12-18 |
-| LeetCode | [503. Next Greater Element II](problems/0503-next-greater-element-ii/) | Medium | Python3 | 2026-12-13 |
+| LeetCode | [503. Next Greater Element II](problems/0503-next-greater-element-ii/) | Medium | Python3 | 2026-12-23 |
 | LeetCode | [525. Contiguous Array](problems/0525-contiguous-array/) | Medium | Python3 | 2026-12-16 |
 | LeetCode | [547. Number of Provinces](problems/0547-number-of-provinces/) | Medium | Python3 | 2026-12-16 |
 | LeetCode | [695. Max Area of Island](problems/0695-max-area-of-island/) | Medium | Python3 | 2026-12-17 |

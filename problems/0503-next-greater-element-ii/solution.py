@@ -4,10 +4,10 @@ class Solution:
         n=len(nums)
         ans=[-1]*n
         for i in range(2*n):
-            j=i%n
-            while stk and nums[stk[-1]]<nums[j]:
+            k=i%n
+            while stk and nums[stk[-1]]<nums[k]:
                 a=stk.pop()
-                ans[a]=nums[j]
+                ans[a]=nums[k]
             if i<n:
                 stk.append(i)
         return ans

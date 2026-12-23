@@ -158,13 +158,14 @@
     "date": "2026-12-18"
   },
   "503": {
+    "platform": "LeetCode",
     "title": "Next Greater Element II",
     "difficulty": "Medium",
     "folder": "problems/0503-next-greater-element-ii",
     "languages": [
       "Python3"
     ],
-    "date": "2026-12-13"
+    "date": "2026-12-23"
   },
   "525": {
     "platform": "LeetCode",
