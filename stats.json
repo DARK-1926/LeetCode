@@ -455,5 +455,15 @@
       "Python3"
     ],
     "date": "2026-12-23"
+  },
+  "codechef:BROKENKEYS": {
+    "platform": "CodeChef",
+    "title": "BROKENKEYS",
+    "difficulty": "",
+    "folder": "codechef/BROKENKEYS",
+    "languages": [
+      "Python3"
+    ],
+    "date": "2026-12-23"
   }
 }
