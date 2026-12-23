@@ -9,9 +9,9 @@ class Solution:
         ans=0
         def dfs(node,l,r):
             nonlocal ans
-            if node is None:
+            if not node:
                 return
-            ans=max(ans,l,r)
+            ans=max(l,r,ans)
             dfs(node.left,r+1,0)
             dfs(node.right,0,l+1)
         dfs(root,0,0)

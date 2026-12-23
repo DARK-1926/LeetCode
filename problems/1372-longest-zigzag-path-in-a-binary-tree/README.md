@@ -8,9 +8,9 @@
 | Difficulty | Medium |
 | Topics | Dynamic Programming, Tree, Depth-First Search, Binary Tree, DP on Trees |
 | Language | Python3 |
-| Runtime | 69 ms (beats 72.8%) |
-| Memory | 38.6 MB (beats 22.9%) |
-| Solved on | 2026-12-17 |
+| Runtime | 67 ms (beats 78.2%) |
+| Memory | 37.8 MB (beats 80.7%) |
+| Solved on | 2026-12-23 |
 
 Code: [solution.py](solution.py)
 
