@@ -445,5 +445,15 @@
       "Python3"
     ],
     "date": "2026-12-23"
+  },
+  "codechef:SUMOFDIST": {
+    "platform": "CodeChef",
+    "title": "SUMOFDIST",
+    "difficulty": "",
+    "folder": "codechef/SUMOFDIST",
+    "languages": [
+      "Python3"
+    ],
+    "date": "2026-12-23"
   }
 }
