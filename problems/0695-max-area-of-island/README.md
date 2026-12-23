@@ -8,11 +8,13 @@
 | Difficulty | Medium |
 | Topics | Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix |
 | Language | Python3 |
-| Runtime | 22 ms (beats 49.8%) |
-| Memory | 20.7 MB (beats 24.4%) |
-| Solved on | 2026-12-17 |
+| Runtime | 19 ms (beats 66.4%) |
+| Memory | 20.3 MB (beats 57.8%) |
+| Solved on | 2026-12-23 |
 
 Code: [solution.py](solution.py)
+
+![Accepted submission](screenshot.png)
 
 ## My approach
 

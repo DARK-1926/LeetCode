@@ -7,7 +7,7 @@ class Solution:
             if grid[l][r]==0:
                 return 0
             grid[l][r]=0
-            return 1+ solve(l-1,r)+solve(l+1,r)+solve(l,r+1)+solve(l,r-1)
+            return 1+solve(l-1,r)+solve(l+1,r)+solve(l,r-1)+solve(l,r+1)
         ans=0
         for i in range(n):
             for j in range(m):
