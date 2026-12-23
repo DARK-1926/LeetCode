@@ -1,6 +1,6 @@
 # My coding solutions
 
-**43 solved** - Easy 1 · Medium 24 · Hard 2
+**44 solved** - Easy 1 · Medium 24 · Hard 2
 
 | Platform | Problem | Difficulty | Language | Last solved |
 |---|---|---|---|---|
@@ -46,6 +46,7 @@
 | CodeChef | [REMELEM](codechef/REMELEM/) | - | Python3 | 2026-12-21 |
 | CodeChef | [STRAME](codechef/STRAME/) | - | Python3 | 2026-12-18 |
 | CodeChef | [SUBMIN](codechef/SUBMIN/) | - | Python3 | 2026-12-15 |
+| CodeChef | [TWOCOUPONS](codechef/TWOCOUPONS/) | - | Python3 | 2026-12-23 |
 | CodeChef | [WHIPLASH](codechef/WHIPLASH/) | - | Python3 | 2026-12-17 |
 
 _Committed automatically by LeetCode Sync._

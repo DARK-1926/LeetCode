@@ -425,5 +425,15 @@
       "Python3"
     ],
     "date": "2026-12-21"
+  },
+  "codechef:TWOCOUPONS": {
+    "platform": "CodeChef",
+    "title": "TWOCOUPONS",
+    "difficulty": "",
+    "folder": "codechef/TWOCOUPONS",
+    "languages": [
+      "Python3"
+    ],
+    "date": "2026-12-23"
   }
 }
