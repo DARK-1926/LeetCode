@@ -435,5 +435,15 @@
       "Python3"
     ],
     "date": "2026-12-23"
+  },
+  "codechef:SHOOTSTREAK": {
+    "platform": "CodeChef",
+    "title": "SHOOTSTREAK",
+    "difficulty": "",
+    "folder": "codechef/SHOOTSTREAK",
+    "languages": [
+      "Python3"
+    ],
+    "date": "2026-12-23"
   }
 }
