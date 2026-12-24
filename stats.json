@@ -108,6 +108,16 @@
     ],
     "date": "2026-12-19"
   },
+  "300": {
+    "platform": "LeetCode",
+    "title": "Longest Increasing Subsequence",
+    "difficulty": "Medium",
+    "folder": "problems/0300-longest-increasing-subsequence",
+    "languages": [
+      "Python3"
+    ],
+    "date": "2026-12-24"
+  },
   "329": {
     "platform": "LeetCode",
     "title": "Longest Increasing Path in a Matrix",
