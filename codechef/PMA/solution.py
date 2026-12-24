@@ -6,7 +6,7 @@ for i in range(int(input())):
     summ2=0
     l,k=-1,0
     for i in range(0,n):
-        if i%2:
+        if i%2 :
             if abs(arr[i])>=l:
                 l=abs(arr[i])
                 k=i

@@ -8,7 +8,7 @@
 | Difficulty | - |
 | Topics | - |
 | Language | Python3 |
-| Solved on | 2026-12-18 |
+| Solved on | 2026-12-24 |
 
 Code: [solution.py](solution.py)
 
