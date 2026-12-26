@@ -1,4 +1,14 @@
 {
+  "1": {
+    "platform": "LeetCode",
+    "title": "Two Sum",
+    "difficulty": "Easy",
+    "folder": "problems/0001-two-sum",
+    "languages": [
+      "Python"
+    ],
+    "date": "2026-12-26"
+  },
   "39": {
     "platform": "LeetCode",
     "title": "Combination Sum",
