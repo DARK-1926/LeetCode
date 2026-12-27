@@ -207,6 +207,16 @@
     ],
     "date": "2026-12-16"
   },
+  "621": {
+    "platform": "LeetCode",
+    "title": "Task Scheduler",
+    "difficulty": "Medium",
+    "folder": "problems/0621-task-scheduler",
+    "languages": [
+      "Python3"
+    ],
+    "date": "2026-12-27"
+  },
   "695": {
     "platform": "LeetCode",
     "title": "Max Area of Island",

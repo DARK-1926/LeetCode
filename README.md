@@ -1,6 +1,6 @@
 # My coding solutions
 
-**49 solved** - Easy 2 · Medium 25 · Hard 2
+**50 solved** - Easy 2 · Medium 26 · Hard 2
 
 | Platform | Problem | Difficulty | Language | Last solved |
 |---|---|---|---|---|
@@ -25,6 +25,7 @@
 | LeetCode | [503. Next Greater Element II](problems/0503-next-greater-element-ii/) | Medium | Python3 | 2026-12-23 |
 | LeetCode | [525. Contiguous Array](problems/0525-contiguous-array/) | Medium | Python3 | 2026-12-16 |
 | LeetCode | [547. Number of Provinces](problems/0547-number-of-provinces/) | Medium | Python3 | 2026-12-16 |
+| LeetCode | [621. Task Scheduler](problems/0621-task-scheduler/) | Medium | Python3 | 2026-12-27 |
 | LeetCode | [695. Max Area of Island](problems/0695-max-area-of-island/) | Medium | Python3 | 2026-12-23 |
 | LeetCode | [698. Partition to K Equal Sum Subsets](problems/0698-partition-to-k-equal-sum-subsets/) | Medium | Python3 | 2026-12-23 |
 | LeetCode | [721. Accounts Merge](problems/0721-accounts-merge/) | Medium | Python3 | 2026-12-18 |
