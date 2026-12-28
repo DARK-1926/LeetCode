@@ -306,6 +306,16 @@
     ],
     "date": "2026-12-16"
   },
+  "1094": {
+    "platform": "LeetCode",
+    "title": "Car Pooling",
+    "difficulty": "Medium",
+    "folder": "problems/1094-car-pooling",
+    "languages": [
+      "Python3"
+    ],
+    "date": "2026-12-28"
+  },
   "1372": {
     "platform": "LeetCode",
     "title": "Longest ZigZag Path in a Binary Tree",
