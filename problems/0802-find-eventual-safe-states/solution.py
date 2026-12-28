@@ -1,20 +1,21 @@
 class Solution:
     def eventualSafeNodes(self, graph: list[list[int]]) -> list[int]:
-        n=len(graph)
-        state=[0]*n
-        def dfs(node):
-            if state[node]==2:
-                return True
-            if state[node]==1:
+        N=len(graph)
+        stat=[0]*N
+        def dfs(n):
+            if stat[n]==1:
                 return False
-            state[node]=1
-            for j in graph[node]:
-                if not dfs(j):
-                    return False
-            state[node]=2
-            return True
+            elif stat[n]==2:
+                return True
+            else:
+                stat[n]=1
+                for i in graph[n]:
+                    if not dfs(i):
+                        return False
+                stat[n]=2
+                return True
         ans=[]
-        for i in range(n):
-            if dfs(i):
-                ans.append(i)
+        for k in range(N):
+            if dfs(k):
+                ans.append(k)
         return sorted(ans)

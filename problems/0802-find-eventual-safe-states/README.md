@@ -8,9 +8,9 @@
 | Difficulty | Medium |
 | Topics | Depth-First Search, Breadth-First Search, Graph Theory, Topological Sort, Kosaraju's Algorithm, Tarjan's SCC Algorithm |
 | Language | Python3 |
-| Runtime | 26 ms (beats 90.4%) |
-| Memory | 28.3 MB (beats 27.9%) |
-| Solved on | 2026-12-19 |
+| Runtime | 30 ms (beats 76.0%) |
+| Memory | 27.7 MB (beats 45.7%) |
+| Solved on | 2026-12-28 |
 
 Code: [solution.py](solution.py)
 

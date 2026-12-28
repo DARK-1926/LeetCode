@@ -30,7 +30,7 @@
 | LeetCode | [695. Max Area of Island](problems/0695-max-area-of-island/) | Medium | Python3 | 2026-12-23 |
 | LeetCode | [698. Partition to K Equal Sum Subsets](problems/0698-partition-to-k-equal-sum-subsets/) | Medium | Python3 | 2026-12-23 |
 | LeetCode | [721. Accounts Merge](problems/0721-accounts-merge/) | Medium | Python3 | 2026-12-18 |
-| LeetCode | [802. Find Eventual Safe States](problems/0802-find-eventual-safe-states/) | Medium | Python3 | 2026-12-19 |
+| LeetCode | [802. Find Eventual Safe States](problems/0802-find-eventual-safe-states/) | Medium | Python3 | 2026-12-28 |
 | LeetCode | [901. Online Stock Span](problems/0901-online-stock-span/) | Medium | Python3 | 2026-12-13 |
 | LeetCode | [907. Sum of Subarray Minimums](problems/0907-sum-of-subarray-minimums/) | Medium | Python3 | 2026-12-28 |
 | LeetCode | [973. K Closest Points to Origin](problems/0973-k-closest-points-to-origin/) | Medium | Python3 | 2026-12-16 |
