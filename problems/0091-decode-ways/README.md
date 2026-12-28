@@ -8,9 +8,9 @@
 | Difficulty | Medium |
 | Topics | String, Dynamic Programming |
 | Language | Python3 |
-| Runtime | 1 ms (beats 50.9%) |
-| Memory | 19.2 MB (beats 41.9%) |
-| Solved on | 2026-12-18 |
+| Runtime | 0 ms (beats 100.0%) |
+| Memory | 19.3 MB (beats 40.6%) |
+| Solved on | 2026-12-28 |
 
 Code: [solution.py](solution.py)
 

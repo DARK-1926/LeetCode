@@ -13,5 +13,4 @@ class Solution:
             if i-2>=0 and valid(s[i-2:i]):
                 temp+=dp[i-2]
             dp[i]=temp
-        print(dp)
         return dp[len(s)]
