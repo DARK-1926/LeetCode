@@ -8,8 +8,8 @@
 | Difficulty | Medium |
 | Topics | Array, Greedy, Sorting |
 | Language | Python3 |
-| Runtime | 55 ms (beats 99.9%) |
-| Memory | 53.4 MB (beats 65.2%) |
+| Runtime | 62 ms (beats 85.3%) |
+| Memory | 53.5 MB (beats 34.3%) |
 | Solved on | 2026-12-28 |
 
 Code: [solution.py](solution.py)

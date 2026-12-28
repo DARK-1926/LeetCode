@@ -6,5 +6,5 @@ class Solution:
         for i in points:
             if i[0]>last:
                 arrow+=1
-                last=i[1]
+                last= i[1]
         return arrow
