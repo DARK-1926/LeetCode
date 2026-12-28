@@ -8,9 +8,9 @@
 | Difficulty | Hard |
 | Topics | Two Pointers, Design, Sorting, Heap (Priority Queue), Data Stream |
 | Language | Python3 |
-| Runtime | 344 ms (beats 51.7%) |
-| Memory | 42.1 MB (beats 37.4%) |
-| Solved on | 2026-12-19 |
+| Runtime | 342 ms (beats 53.8%) |
+| Memory | 42.1 MB (beats 43.6%) |
+| Solved on | 2026-12-28 |
 
 Code: [solution.py](solution.py)
 
