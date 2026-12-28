@@ -1,6 +1,6 @@
 # My coding solutions
 
-**51 solved** - Easy 2 · Medium 27 · Hard 2
+**52 solved** - Easy 2 · Medium 28 · Hard 2
 
 | Platform | Problem | Difficulty | Language | Last solved |
 |---|---|---|---|---|
@@ -11,6 +11,7 @@
 | LeetCode | [79. Word Search](problems/0079-word-search/) | Medium | Python3 | 2026-12-22 |
 | LeetCode | [91. Decode Ways](problems/0091-decode-ways/) | Medium | Python3 | 2026-12-28 |
 | LeetCode | [98. Validate Binary Search Tree](problems/0098-validate-binary-search-tree/) | Medium | Python3 | 2026-12-21 |
+| LeetCode | [134. Gas Station](problems/0134-gas-station/) | Medium | Python3 | 2026-12-28 |
 | LeetCode | [146. LRU Cache](problems/0146-lru-cache/) | Medium | Python | 2026-12-22 |
 | LeetCode | [217. Contains Duplicate](problems/0217-contains-duplicate/) | Easy | Python | 2026-12-14 |
 | LeetCode | [230. Kth Smallest Element in a BST](problems/0230-kth-smallest-element-in-a-bst/) | Medium | Python3 | 2026-12-21 |
