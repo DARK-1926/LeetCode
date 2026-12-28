@@ -8,9 +8,9 @@
 | Difficulty | Medium |
 | Topics | Tree, Binary Search Tree, Binary Tree |
 | Language | Python3 |
-| Runtime | 1 ms (beats 65.5%) |
-| Memory | 22 MB (beats 62.8%) |
-| Solved on | 2026-12-21 |
+| Runtime | 0 ms (beats 100.0%) |
+| Memory | 22.3 MB (beats 11.0%) |
+| Solved on | 2026-12-28 |
 
 Code: [solution.py](solution.py)
 

@@ -6,20 +6,22 @@
 #         self.right = right
 class Solution:
     def deleteNode(self, root: TreeNode | None, k: int) -> TreeNode | None:
-        if not root:
-            return None
-        if k < root.val:
-            root.left = self.deleteNode(root.left, k)
-        elif k > root.val:
-            root.right = self.deleteNode(root.right, k)
-        else:
-            if not root.left:
-                return root.right
-            if not root.right:
-                return root.left
-            temp = root.left
-            while temp.right:
-                temp=temp.right
-            root.val=temp.val
-            root.left=self.deleteNode(root.left,temp.val)
-        return root
+        def de(node,k):
+            if not node:
+                return 
+            if node.val>k:
+                node.left=de(node.left,k)
+            elif node.val<k:
+                node.right=de(node.right,k)
+            else:
+                if not node.left:
+                    return node.right
+                if not node.right:
+                    return node.left
+                temp=node.left
+                while temp.right:
+                    temp=temp.right
+                node.val=temp.val
+                node.left=de(node.left,temp.val)
+            return node
+        return de(root,k)
