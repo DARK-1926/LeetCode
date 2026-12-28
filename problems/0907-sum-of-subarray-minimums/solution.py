@@ -22,7 +22,6 @@ class Solution:
             r=nxt[i]-i
             dic[arr[i]]=dic.get(arr[i],0)+l*r
         cnt=0
-        print(dic)
         for i in dic:
             if dic[i]>0:
                 cnt+=(i*dic[i])
