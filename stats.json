@@ -555,5 +555,15 @@
       "Python3"
     ],
     "date": "2026-12-30"
+  },
+  "codechef:ABSTWIN": {
+    "platform": "CodeChef",
+    "title": "ABSTWIN",
+    "difficulty": "",
+    "folder": "codechef/ABSTWIN",
+    "languages": [
+      "Python3"
+    ],
+    "date": "2026-12-30"
   }
 }
