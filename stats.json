@@ -545,5 +545,15 @@
       "Python3"
     ],
     "date": "2026-12-30"
+  },
+  "codechef:BONUSQ": {
+    "platform": "CodeChef",
+    "title": "BONUSQ",
+    "difficulty": "",
+    "folder": "codechef/BONUSQ",
+    "languages": [
+      "Python3"
+    ],
+    "date": "2026-12-30"
   }
 }

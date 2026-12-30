@@ -1,6 +1,6 @@
 # My coding solutions
 
-**55 solved** - Easy 2 · Medium 29 · Hard 2
+**56 solved** - Easy 2 · Medium 29 · Hard 2
 
 | Platform | Problem | Difficulty | Language | Last solved |
 |---|---|---|---|---|
@@ -39,6 +39,7 @@
 | LeetCode | [1372. Longest ZigZag Path in a Binary Tree](problems/1372-longest-zigzag-path-in-a-binary-tree/) | Medium | Python3 | 2026-12-23 |
 | CodeChef | [ARRHALVES](codechef/ARRHALVES/) | - | Python3 | 2026-12-18 |
 | CodeChef | [BADGEMAX](codechef/BADGEMAX/) | - | Python3 | 2026-12-16 |
+| CodeChef | [BONUSQ](codechef/BONUSQ/) | - | Python3 | 2026-12-30 |
 | CodeChef | [BROKENKEYS](codechef/BROKENKEYS/) | - | Python3 | 2026-12-23 |
 | CodeChef | [CHCOINSG](codechef/CHCOINSG/) | - | Python3 | 2026-12-21 |
 | CodeChef | [CHFHEIST](codechef/CHFHEIST/) | - | Python3 | 2026-12-17 |
