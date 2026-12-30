@@ -535,5 +535,15 @@
       "Python3"
     ],
     "date": "2026-12-30"
+  },
+  "codechef:DBLSCAN": {
+    "platform": "CodeChef",
+    "title": "DBLSCAN",
+    "difficulty": "",
+    "folder": "codechef/DBLSCAN",
+    "languages": [
+      "Python3"
+    ],
+    "date": "2026-12-30"
   }
 }

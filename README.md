@@ -1,6 +1,6 @@
 # My coding solutions
 
-**54 solved** - Easy 2 · Medium 29 · Hard 2
+**55 solved** - Easy 2 · Medium 29 · Hard 2
 
 | Platform | Problem | Difficulty | Language | Last solved |
 |---|---|---|---|---|
@@ -44,6 +44,7 @@
 | CodeChef | [CHFHEIST](codechef/CHFHEIST/) | - | Python3 | 2026-12-17 |
 | CodeChef | [COLOUR](codechef/COLOUR/) | - | Python3 | 2026-12-17 |
 | CodeChef | [COMEBACKS](codechef/COMEBACKS/) | - | Python3 | 2026-12-16 |
+| CodeChef | [DBLSCAN](codechef/DBLSCAN/) | - | Python3 | 2026-12-30 |
 | CodeChef | [EQUALITY](codechef/EQUALITY/) | - | Python3 | 2026-12-16 |
 | CodeChef | [FIVESETS](codechef/FIVESETS/) | - | Python3 | 2026-12-16 |
 | CodeChef | [MAXAGRY](codechef/MAXAGRY/) | - | Python3 | 2026-12-21 |
