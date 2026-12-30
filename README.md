@@ -1,6 +1,6 @@
 # My coding solutions
 
-**53 solved** - Easy 2 · Medium 29 · Hard 2
+**54 solved** - Easy 2 · Medium 29 · Hard 2
 
 | Platform | Problem | Difficulty | Language | Last solved |
 |---|---|---|---|---|
@@ -52,6 +52,7 @@
 | CodeChef | [PMA](codechef/PMA/) | - | Python3 | 2026-12-24 |
 | CodeChef | [REMELEM](codechef/REMELEM/) | - | Python3 | 2026-12-21 |
 | CodeChef | [SHOOTSTREAK](codechef/SHOOTSTREAK/) | - | Python3 | 2026-12-23 |
+| CodeChef | [SHORTYR](codechef/SHORTYR/) | - | Python3 | 2026-12-30 |
 | CodeChef | [STRAME](codechef/STRAME/) | - | Python3 | 2026-12-18 |
 | CodeChef | [SUBMIN](codechef/SUBMIN/) | - | Python3 | 2026-12-15 |
 | CodeChef | [SUMOFDIST](codechef/SUMOFDIST/) | - | Python3 | 2026-12-23 |
